@@ -57,7 +57,7 @@ function updateControls() {
     $('empty').hidden = items.length > 0;
     $('summary').textContent = items.length ? `${done} 組完成 · ${waiting} 組等待${failed ? ` · ${failed} 組需重試` : ''}${processing ? ' · 正在依序處理' : ''}` : '加入檔案後，即可開始處理。';
     $('start').disabled = processing || waiting === 0;
-    $('start').textContent = processing ? '處理中…' : '開始處理';
+    $('start').textContent = processing ? '處理中...' : '開始處理';
     $('clear').disabled = processing || downloading || items.length === 0;
     $('compress').disabled = processing;
     $('download-panel').hidden = done === 0;
@@ -81,7 +81,7 @@ function render(item) {
     selection.append(check, node('span', 'file-name', item.file.name));
     identity.append(selection, node('div', 'ts-text is-description', `${size(item.file.size)} · ${item.extension.toUpperCase()}`));
     const actions = node('div', 'file-actions');
-    const states = { waiting: '等待處理', processing: '處理中…', done: '已完成', error: '處理失敗' };
+    const states = { waiting: '等待處理', processing: '處理中...', done: '已完成', error: '處理失敗' };
     actions.append(node('span', `ts-badge ${item.status === 'done' ? 'is-positive' : item.status === 'error' ? 'is-negative' : ''}`, states[item.status]));
     if (item.status === 'error') actions.append(button('重試', async () => { item.status = 'waiting'; item.error = ''; render(item); await processQueue(); }));
     const remove = button('移除', async () => {
@@ -191,7 +191,7 @@ async function batch(mode) {
     try {
         for (const item of selected) await syncName(item);
         if (mode === 'all') {
-            $('download-status').textContent = '正在打包 ZIP…';
+            $('download-status').textContent = '正在打包 ZIP...';
             const archive = await api('archive', { ids: selected.map((item) => item.job.id) });
             triggerDownload({ bundle: archive.bundle });
             $('download-status').textContent = `已送出 ${selected.length} 組檔案的 ZIP 下載。`;
