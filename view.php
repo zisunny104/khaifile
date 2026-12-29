@@ -24,7 +24,7 @@ $e = fn(string $s): string => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
     <section class="ts-box has-top-spaced-large" aria-labelledby="upload-title">
         <div class="ts-content">
             <h2 id="upload-title" class="ts-header is-large">加入檔案</h2>
-            <div id="drop-zone" class="drop-zone has-top-spaced" tabindex="0" role="button" aria-label="選擇或拖放多個檔案">
+            <div id="drop-zone" class="drop-zone has-top-spaced" tabindex="0" role="button">
                 <span class="ts-icon is-file-arrow-up-icon is-huge" aria-hidden="true"></span>
                 <div class="ts-header is-big has-top-spaced-small">把檔案拖到這裡</div>
                 <div class="ts-text is-description has-top-spaced-small">或點一下選擇檔案，可混合加入多份文件</div>
