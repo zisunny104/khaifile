@@ -316,7 +316,7 @@ function kf_process(string $ownerDir, string $base, array $config): array
             $manifest['notes'][] = $note;
         }
         if ($ext !== 'pdf' || $chosen !== $source) {
-            $manifest['outputs']['pdf'] = ['path'=>substr($chosen, strlen($dir)+1),'ext'=>'pdf','label'=>$chosen !== $pdf ? 'PDF（已壓縮）' : 'PDF','size'=>filesize($chosen)];
+            $manifest['outputs']['pdf'] = ['path'=>substr($chosen, strlen($dir)+1),'ext'=>'pdf','label'=>$chosen !== $pdf ? '壓縮版 PDF' : 'PDF','size'=>filesize($chosen)];
         }
         foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator($dir, FilesystemIterator::SKIP_DOTS)) as $entry) {
             if ($entry->isLink()) throw new KfError('轉換結果包含不允許的連結。', 422);
