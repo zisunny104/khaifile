@@ -13,7 +13,6 @@
 #khaifile-page .drop-zone { padding: 2rem 1rem; text-align: center; border: 2px dashed var(--ts-gray-300); border-radius: .5rem; cursor: pointer; }
 #khaifile-page .drop-zone.drag-over { border-color: var(--ts-primary-500); background: var(--ts-primary-50); }
 #khaifile-page .drop-zone .ts-header { justify-content: center; text-align: center; }
-#khaifile-page .drop-zone:focus-visible, #khaifile-page button:focus-visible, #khaifile-page a:focus-visible, #khaifile-page summary:focus-visible { outline: 3px solid var(--ts-primary-500); outline-offset: 3px; }
 #khaifile-page .settings { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; }
 #khaifile-page .empty-state { padding: 3rem 1rem; text-align: center; }
 #khaifile-page .queue { display: grid; gap: 1rem; }

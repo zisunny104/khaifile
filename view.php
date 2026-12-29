@@ -13,6 +13,7 @@ $e = fn(string $s): string => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
     <title>KhaiFile - KoiLiSu | prjToka</title>
     <link rel="stylesheet" href="<?= $e($assetBase) ?>/vendor/tocas/tocas.min.css">
     <link rel="stylesheet" href="<?= $e($assetBase) ?>/assets/app.css">
+    <link rel="stylesheet" href="<?= $e($assetBase) ?>/assets/a11y.css">
     <script src="<?= $e($assetBase) ?>/vendor/tocas/tocas.min.js" defer></script>
     <script src="<?= $e($assetBase) ?>/assets/app.js" type="module"></script>
 </head>
